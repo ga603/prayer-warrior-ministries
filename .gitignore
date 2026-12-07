@@ -1,0 +1,8 @@
+# Original template files and full-size photos (not used by the site)
+_archive/
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
